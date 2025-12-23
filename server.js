@@ -1,7 +1,6 @@
 require('dotenv').config();
 const express = require("express");
 const cors = require("cors");
-const path = require("path");
 const mongoose = require("mongoose");
 
 // 引入 Routes
@@ -26,12 +25,10 @@ app.use("/api/bookings", bookingRoutes);
 app.use("/api/students", studentRoutes);
 app.use("/api/courses", courseRoutes);
 
-// 提供前端靜態檔案 (Production 模式用)
-const frontendPath = path.join(__dirname, "../frontend/dist");
-app.use(express.static(frontendPath));
-
-app.get("*", (req, res) => {
-  res.sendFile(path.join(frontendPath, "index.html"));
+// ✅ 修改的部分在這裡：
+// 我們不再去讀取前端檔案，而是直接回傳一個簡單的訊息
+app.get("/", (req, res) => {
+  res.send("Hello! ArtMove Backend is running successfully!");
 });
 
 app.listen(PORT, () => {
