@@ -1,0 +1,42 @@
+[
+  {
+    "id": "c1",
+    "name": "Private Pilates",
+    "category": "Pilates",
+    "type": "Private",
+    "duration": 60,
+    "price": 800,
+    "color": "#FFB347",
+    "emoji": "🧘"
+  },
+  {
+    "id": "c2",
+    "name": "Duet Reformer",
+    "category": "Pilates",
+    "type": "Duet",
+    "duration": 60,
+    "price": 500,
+    "color": "#98D4BB",
+    "emoji": "💪"
+  },
+  {
+    "id": "c3",
+    "name": "Gyrotonic Solo",
+    "category": "Gyrotonic",
+    "type": "Private",
+    "duration": 60,
+    "price": 900,
+    "color": "#C5A3CF",
+    "emoji": "⭐"
+  },
+  {
+    "id": "c4",
+    "name": "Mat Group",
+    "category": "Mat Pilates",
+    "type": "Group",
+    "duration": 60,
+    "price": 200,
+    "color": "#FFCBA4",
+    "emoji": "🌸"
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "s1",
+    "name": "Raymond",
+    "nickname": "Ray",
+    "phone": "66668888",
+    "age": "35",
+    "wechat": "ray_mo",
+    "remark": "上月整親條腰",
+    "credits": 8,
+    "total": 10,
+    "status": "active",
+    "expiry": "2025-03-31",
+    "color": "#FFB347",
+    "emoji": "💪",
+    "username": "raymond",
+    "password": "1234"
+  },
+  {
+    "id": "s2",
+    "name": "Alice Chan",
+    "nickname": "Ali",
+    "phone": "66667777",
+    "age": "28",
+    "wechat": "alice_c",
+    "remark": "",
+    "credits": 2,
+    "total": 10,
+    "status": "active",
+    "expiry": "2025-01-15",
+    "color": "#98D4BB",
+    "emoji": "🧘",
+    "username": "alice",
+    "password": "1234"
+  },
+  {
+    "id": "s3",
+    "name": "Bob Wong",
+    "nickname": "",
+    "phone": "66669999",
+    "age": "42",
+    "wechat": "",
+    "remark": "膝蓋有舊患",
+    "credits": 0,
+    "total": 5,
+    "status": "inactive",
+    "expiry": "2024-12-01",
+    "color": "#C5A3CF",
+    "emoji": "⭐",
+    "username": "bob",
+    "password": "1234"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "studentId": "s1",
+    "courseId": "c1",
+    "date": "2025-12-23",
+    "startTime": "10:00",
+    "status": "booked"
+  },
+  {
+    "id": 2,
+    "studentId": "s2",
+    "courseId": "c4",
+    "date": "2025-12-23",
+    "startTime": "11:00",
+    "status": "deducted"
+  },
+  {
+    "id": 3,
+    "studentId": "s1",
+    "courseId": "c3",
+    "date": "2025-12-23",
+    "startTime": "14:00",
+    "status": "booked"
+  },
+  {
+    "id": 4,
+    "studentId": "s1",
+    "courseId": "c1",
+    "date": "2025-12-28",
+    "startTime": "10:00",
+    "status": "booked"
+  }
+]
